@@ -7,7 +7,7 @@ The classic tic-tac-toe game built in C++ using minimax algorithm (w/o alpha-bet
 
 **Step 2** - Open Terminal(macOS/Linux) or CommandLine(Windows) and run the following command:
 
-```cmake -S . -B build && cmake --build build && ./build/tic-tac-toe```
+```cmake -S . -B build && cmake --build build && ./build/tic_tac_toe```
 
 ### Expectations from the game
 
