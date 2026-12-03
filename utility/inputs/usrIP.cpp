@@ -14,13 +14,22 @@ void usrIP(std::string board[3][3], bool isAIturn) {
             std::cout << "\nEnter the row:" << std::endl;
             std::cin >> row;
             if (std::cin.fail()) {
+                if (std::cin.eof()) {
+                    std::cout << "\nInput closed. Exiting...\n";
+                    exit(0);
+                }
                 std::cout << "Invalid input. Please enter a whole number.\n";
                 std::cin.clear();
                 std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+                continue;
             }
             std::cout << "\nEnter the column:" << std::endl;
             std::cin >> col;
             if (std::cin.fail()) {
+                if (std::cin.eof()) {
+                    std::cout << "\nInput closed. Exiting...\n";
+                    exit(0);
+                }
                 std::cout << "Invalid input. Please enter a whole number.\n";
                 std::cin.clear();
                 std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
