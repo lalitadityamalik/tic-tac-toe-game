@@ -2,6 +2,8 @@
 // Created by Lalitaditya Malik on 27/11/26.
 //
 #include <iostream>
+#include <limits>
+#include <cstdlib>
 #include "inputs.h"
 
 void usrIP(std::string board[3][3], bool isAIturn) {
