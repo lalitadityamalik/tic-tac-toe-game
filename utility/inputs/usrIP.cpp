@@ -1,6 +1,9 @@
 //
 // Created by Lalitaditya Malik on 27/11/26.
 //
+#include <iostream>
+#include "inputs.h"
+
 void usrIP(std::string board[3][3], bool isAIturn) {
     if (isAIturn == true) {
         exit(0);
