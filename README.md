@@ -20,3 +20,5 @@ Open Terminal(macOS/Linux) or CommandLine(Windows) and run the following command
 ![Alt text](./bread.png)
 
 The AI was tested againest all the 681 possible games and never lost.
+
+![Alt text](./potato.png)
