@@ -19,6 +19,9 @@ int main() {
         std::cout << "\n\tPLAY \t\t\tEXIT\n" << std::endl;
         std::cout << "Enter Response: ";
         std::cin >> userInput;
+        if (std::cin.eof()) {
+            return 0;
+        }
         userInput = toUpperCase(userInput);
         if (userInput == "EXIT") {
             std::cout << "THANK YOU..." << std::endl;
