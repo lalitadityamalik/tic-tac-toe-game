@@ -19,7 +19,12 @@ void playGame(std::string board[3][3]) {
         winner = checkWinner(board);
         if (winner != "") {
             display(board);
-            std::cout << "YOUR WINNER: " << winner << std::endl;
+            if (winner == "X") {
+                std::cout << "AI WINS!" << std::endl;
+            }
+            else {
+                std::cout << "YOU WIN!" << std::endl;
+            }
             return;
         }
         if (isFull(board)) {
@@ -34,7 +39,12 @@ void playGame(std::string board[3][3]) {
         winner = checkWinner(board);
         if (winner != "") {
             display(board);
-            std::cout << "YOUR WINNER: " << winner << std::endl;
+            if (winner == "X") {
+                std::cout << "AI WINS!" << std::endl;
+            }
+            else {
+                std::cout << "YOU WIN!" << std::endl;
+            }
             return;
         }
         if (isFull(board)) {
